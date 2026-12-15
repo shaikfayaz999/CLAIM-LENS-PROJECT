@@ -1,0 +1,1562 @@
+{
+ "_note": "APPROXIMATE coordinates for DISPLAY on the globe only (country centroids, city centres). Source country is a best guess from the domain unless the news feed states it (GDELT 'sourcecountry'). Edit freely.",
+ "countries": {
+  "United States": [
+   39.8,
+   -98.6
+  ],
+  "Canada": [
+   56.1,
+   -106.3
+  ],
+  "Mexico": [
+   23.6,
+   -102.5
+  ],
+  "Brazil": [
+   -14.2,
+   -51.9
+  ],
+  "Argentina": [
+   -38.4,
+   -63.6
+  ],
+  "Chile": [
+   -35.7,
+   -71.5
+  ],
+  "Colombia": [
+   4.6,
+   -74.3
+  ],
+  "Peru": [
+   -9.2,
+   -75.0
+  ],
+  "Venezuela": [
+   6.4,
+   -66.6
+  ],
+  "Cuba": [
+   21.5,
+   -77.8
+  ],
+  "United Kingdom": [
+   54.0,
+   -2.0
+  ],
+  "Ireland": [
+   53.4,
+   -8.2
+  ],
+  "France": [
+   46.2,
+   2.2
+  ],
+  "Germany": [
+   51.2,
+   10.5
+  ],
+  "Spain": [
+   40.5,
+   -3.7
+  ],
+  "Portugal": [
+   39.4,
+   -8.2
+  ],
+  "Italy": [
+   41.9,
+   12.6
+  ],
+  "Netherlands": [
+   52.1,
+   5.3
+  ],
+  "Belgium": [
+   50.5,
+   4.5
+  ],
+  "Switzerland": [
+   46.8,
+   8.2
+  ],
+  "Austria": [
+   47.5,
+   14.6
+  ],
+  "Sweden": [
+   60.1,
+   18.6
+  ],
+  "Norway": [
+   60.5,
+   8.5
+  ],
+  "Denmark": [
+   56.3,
+   9.5
+  ],
+  "Finland": [
+   61.9,
+   25.7
+  ],
+  "Poland": [
+   51.9,
+   19.1
+  ],
+  "Czechia": [
+   49.8,
+   15.5
+  ],
+  "Hungary": [
+   47.2,
+   19.5
+  ],
+  "Romania": [
+   45.9,
+   25.0
+  ],
+  "Greece": [
+   39.1,
+   21.8
+  ],
+  "Ukraine": [
+   48.4,
+   31.2
+  ],
+  "Russia": [
+   61.5,
+   105.3
+  ],
+  "Turkey": [
+   39.0,
+   35.2
+  ],
+  "Belarus": [
+   53.7,
+   27.95
+  ],
+  "Serbia": [
+   44.0,
+   21.0
+  ],
+  "Bulgaria": [
+   42.7,
+   25.5
+  ],
+  "Croatia": [
+   45.1,
+   15.2
+  ],
+  "Lithuania": [
+   55.2,
+   23.9
+  ],
+  "Latvia": [
+   56.9,
+   24.6
+  ],
+  "Estonia": [
+   58.6,
+   25.0
+  ],
+  "Iceland": [
+   65.0,
+   -19.0
+  ],
+  "Israel": [
+   31.0,
+   34.85
+  ],
+  "Palestine": [
+   31.9,
+   35.2
+  ],
+  "Lebanon": [
+   33.85,
+   35.86
+  ],
+  "Jordan": [
+   30.6,
+   36.2
+  ],
+  "Syria": [
+   34.8,
+   39.0
+  ],
+  "Iraq": [
+   33.2,
+   43.7
+  ],
+  "Iran": [
+   32.4,
+   53.7
+  ],
+  "Saudi Arabia": [
+   23.9,
+   45.1
+  ],
+  "Yemen": [
+   15.55,
+   48.5
+  ],
+  "Oman": [
+   21.5,
+   55.9
+  ],
+  "United Arab Emirates": [
+   23.4,
+   53.8
+  ],
+  "Qatar": [
+   25.35,
+   51.2
+  ],
+  "Kuwait": [
+   29.3,
+   47.5
+  ],
+  "Bahrain": [
+   26.0,
+   50.55
+  ],
+  "Egypt": [
+   26.8,
+   30.8
+  ],
+  "Libya": [
+   26.3,
+   17.2
+  ],
+  "Tunisia": [
+   33.9,
+   9.5
+  ],
+  "Algeria": [
+   28.0,
+   1.7
+  ],
+  "Morocco": [
+   31.8,
+   -7.1
+  ],
+  "Nigeria": [
+   9.1,
+   8.7
+  ],
+  "Ghana": [
+   7.95,
+   -1.0
+  ],
+  "Kenya": [
+   -0.02,
+   37.9
+  ],
+  "Ethiopia": [
+   9.1,
+   40.5
+  ],
+  "Tanzania": [
+   -6.4,
+   34.9
+  ],
+  "Uganda": [
+   1.4,
+   32.3
+  ],
+  "South Africa": [
+   -30.6,
+   22.9
+  ],
+  "Zimbabwe": [
+   -19.0,
+   29.2
+  ],
+  "Zambia": [
+   -13.1,
+   27.8
+  ],
+  "Senegal": [
+   14.5,
+   -14.45
+  ],
+  "Sudan": [
+   12.9,
+   30.2
+  ],
+  "Somalia": [
+   5.15,
+   46.2
+  ],
+  "DR Congo": [
+   -4.0,
+   21.8
+  ],
+  "Angola": [
+   -11.2,
+   17.9
+  ],
+  "Mozambique": [
+   -18.7,
+   35.5
+  ],
+  "Cameroon": [
+   7.4,
+   12.35
+  ],
+  "Ivory Coast": [
+   7.54,
+   -5.55
+  ],
+  "India": [
+   20.6,
+   79.0
+  ],
+  "Pakistan": [
+   30.4,
+   69.3
+  ],
+  "Bangladesh": [
+   23.7,
+   90.35
+  ],
+  "Sri Lanka": [
+   7.9,
+   80.8
+  ],
+  "Nepal": [
+   28.4,
+   84.1
+  ],
+  "Bhutan": [
+   27.5,
+   90.4
+  ],
+  "Afghanistan": [
+   33.9,
+   67.7
+  ],
+  "China": [
+   35.9,
+   104.2
+  ],
+  "Japan": [
+   36.2,
+   138.25
+  ],
+  "South Korea": [
+   35.9,
+   127.8
+  ],
+  "North Korea": [
+   40.3,
+   127.5
+  ],
+  "Taiwan": [
+   23.7,
+   121.0
+  ],
+  "Hong Kong": [
+   22.3,
+   114.2
+  ],
+  "Mongolia": [
+   46.9,
+   103.8
+  ],
+  "Thailand": [
+   15.9,
+   101.0
+  ],
+  "Vietnam": [
+   14.06,
+   108.3
+  ],
+  "Malaysia": [
+   4.2,
+   102.0
+  ],
+  "Singapore": [
+   1.35,
+   103.8
+  ],
+  "Indonesia": [
+   -0.8,
+   113.9
+  ],
+  "Philippines": [
+   12.9,
+   121.8
+  ],
+  "Myanmar": [
+   21.9,
+   96.0
+  ],
+  "Cambodia": [
+   12.6,
+   105.0
+  ],
+  "Kazakhstan": [
+   48.0,
+   66.9
+  ],
+  "Uzbekistan": [
+   41.4,
+   64.6
+  ],
+  "Australia": [
+   -25.3,
+   133.8
+  ],
+  "New Zealand": [
+   -40.9,
+   174.9
+  ]
+ },
+ "aliases": {
+  "United States of America": "United States",
+  "USA": "United States",
+  "US": "United States",
+  "U.S.": "United States",
+  "UK": "United Kingdom",
+  "Britain": "United Kingdom",
+  "England": "United Kingdom",
+  "Scotland": "United Kingdom",
+  "UAE": "United Arab Emirates",
+  "Emirates": "United Arab Emirates",
+  "Russian Federation": "Russia",
+  "Korea, South": "South Korea",
+  "Republic of Korea": "South Korea",
+  "Korea": "South Korea",
+  "Czech Republic": "Czechia",
+  "Turkiye": "Turkey",
+  "Türkiye": "Turkey",
+  "Congo": "DR Congo",
+  "Democratic Republic of the Congo": "DR Congo",
+  "Cote d'Ivoire": "Ivory Coast",
+  "Hong Kong SAR": "Hong Kong",
+  "Burma": "Myanmar",
+  "Holland": "Netherlands",
+  "Viet Nam": "Vietnam",
+  "Bharat": "India",
+  "Great Britain": "United Kingdom"
+ },
+ "cctld": {
+  "in": "India",
+  "uk": "United Kingdom",
+  "au": "Australia",
+  "ca": "Canada",
+  "us": "United States",
+  "de": "Germany",
+  "fr": "France",
+  "es": "Spain",
+  "it": "Italy",
+  "nl": "Netherlands",
+  "be": "Belgium",
+  "ch": "Switzerland",
+  "at": "Austria",
+  "se": "Sweden",
+  "no": "Norway",
+  "dk": "Denmark",
+  "fi": "Finland",
+  "pl": "Poland",
+  "cz": "Czechia",
+  "hu": "Hungary",
+  "ro": "Romania",
+  "gr": "Greece",
+  "ua": "Ukraine",
+  "ru": "Russia",
+  "tr": "Turkey",
+  "il": "Israel",
+  "ps": "Palestine",
+  "lb": "Lebanon",
+  "jo": "Jordan",
+  "sy": "Syria",
+  "iq": "Iraq",
+  "ir": "Iran",
+  "sa": "Saudi Arabia",
+  "ye": "Yemen",
+  "om": "Oman",
+  "ae": "United Arab Emirates",
+  "qa": "Qatar",
+  "kw": "Kuwait",
+  "bh": "Bahrain",
+  "eg": "Egypt",
+  "ly": "Libya",
+  "tn": "Tunisia",
+  "dz": "Algeria",
+  "ma": "Morocco",
+  "ng": "Nigeria",
+  "gh": "Ghana",
+  "ke": "Kenya",
+  "et": "Ethiopia",
+  "tz": "Tanzania",
+  "ug": "Uganda",
+  "za": "South Africa",
+  "zw": "Zimbabwe",
+  "zm": "Zambia",
+  "sn": "Senegal",
+  "sd": "Sudan",
+  "so": "Somalia",
+  "cd": "DR Congo",
+  "ao": "Angola",
+  "mz": "Mozambique",
+  "cm": "Cameroon",
+  "ci": "Ivory Coast",
+  "pk": "Pakistan",
+  "bd": "Bangladesh",
+  "lk": "Sri Lanka",
+  "np": "Nepal",
+  "bt": "Bhutan",
+  "af": "Afghanistan",
+  "cn": "China",
+  "jp": "Japan",
+  "kr": "South Korea",
+  "kp": "North Korea",
+  "tw": "Taiwan",
+  "hk": "Hong Kong",
+  "mn": "Mongolia",
+  "th": "Thailand",
+  "vn": "Vietnam",
+  "my": "Malaysia",
+  "sg": "Singapore",
+  "id": "Indonesia",
+  "ph": "Philippines",
+  "mm": "Myanmar",
+  "kh": "Cambodia",
+  "kz": "Kazakhstan",
+  "uz": "Uzbekistan",
+  "nz": "New Zealand",
+  "ie": "Ireland",
+  "pt": "Portugal",
+  "br": "Brazil",
+  "ar": "Argentina",
+  "cl": "Chile",
+  "co": "Colombia",
+  "pe": "Peru",
+  "ve": "Venezuela",
+  "cu": "Cuba",
+  "mx": "Mexico",
+  "by": "Belarus",
+  "rs": "Serbia",
+  "bg": "Bulgaria",
+  "hr": "Croatia",
+  "lt": "Lithuania",
+  "lv": "Latvia",
+  "ee": "Estonia",
+  "is": "Iceland"
+ },
+ "suffix_country": {
+  ".gov": "United States",
+  ".mil": "United States",
+  ".edu": "United States"
+ },
+ "domains": {
+  "abcnews.go.com": "United States",
+  "apnews.com": "United States",
+  "arstechnica.com": "United States",
+  "bloomberg.com": "United States",
+  "britannica.com": "United States",
+  "cbsnews.com": "United States",
+  "cnbc.com": "United States",
+  "cnn.com": "United States",
+  "nbcnews.com": "United States",
+  "nytimes.com": "United States",
+  "pbs.org": "United States",
+  "propublica.org": "United States",
+  "sciencedaily.com": "United States",
+  "scientificamerican.com": "United States",
+  "smithsonianmag.com": "United States",
+  "techcrunch.com": "United States",
+  "theverge.com": "United States",
+  "time.com": "United States",
+  "usatoday.com": "United States",
+  "washingtonpost.com": "United States",
+  "wired.com": "United States",
+  "wsj.com": "United States",
+  "latimes.com": "United States",
+  "wikipedia.org": "United States",
+  "science.org": "United States",
+  "nejm.org": "United States",
+  "arxiv.org": "United States",
+  "un.org": "United States",
+  "imf.org": "United States",
+  "worldbank.org": "United States",
+  "factcheck.org": "United States",
+  "politifact.com": "United States",
+  "snopes.com": "United States",
+  "checkyourfact.com": "United States",
+  "leadstories.com": "United States",
+  "facebook.com": "United States",
+  "instagram.com": "United States",
+  "twitter.com": "United States",
+  "x.com": "United States",
+  "youtube.com": "United States",
+  "reddit.com": "United States",
+  "pinterest.com": "United States",
+  "quora.com": "United States",
+  "medium.com": "United States",
+  "substack.com": "United States",
+  "wordpress.com": "United States",
+  "blogspot.com": "United States",
+  "ncbi.nlm.nih.gov": "United States",
+  "pubmed.ncbi.nlm.nih.gov": "United States",
+  "nasa.gov": "United States",
+  "bbc.com": "United Kingdom",
+  "bbc.co.uk": "United Kingdom",
+  "theguardian.com": "United Kingdom",
+  "economist.com": "United Kingdom",
+  "ft.com": "United Kingdom",
+  "newscientist.com": "United Kingdom",
+  "nature.com": "United Kingdom",
+  "thelancet.com": "United Kingdom",
+  "bmj.com": "United Kingdom",
+  "fullfact.org": "United Kingdom",
+  "reuters.com": "United Kingdom",
+  "afp.com": "France",
+  "factcheck.afp.com": "France",
+  "france24.com": "France",
+  "unesco.org": "France",
+  "oecd.org": "France",
+  "dw.com": "Germany",
+  "aljazeera.com": "Qatar",
+  "who.int": "Switzerland",
+  "wto.org": "Switzerland",
+  "europa.eu": "Belgium",
+  "ecb.europa.eu": "Germany",
+  "theconversation.com": "Australia",
+  "africacheck.org": "South Africa",
+  "maldita.es": "Spain",
+  "misbar.com": "Jordan",
+  "verafiles.org": "Philippines",
+  "cbc.ca": "Canada",
+  "theglobeandmail.com": "Canada",
+  "dawn.com": "Pakistan",
+  "scmp.com": "Hong Kong",
+  "straitstimes.com": "Singapore",
+  "unicef.org": "United States",
+  "thehindu.com": "India",
+  "frontline.thehindu.com": "India",
+  "thehindubusinessline.com": "India",
+  "ndtv.com": "India",
+  "hindustantimes.com": "India",
+  "indianexpress.com": "India",
+  "deccanherald.com": "India",
+  "timesofindia.indiatimes.com": "India",
+  "economictimes.indiatimes.com": "India",
+  "business-standard.com": "India",
+  "livemint.com": "India",
+  "firstpost.com": "India",
+  "newindianexpress.com": "India",
+  "telegraphindia.com": "India",
+  "tribuneindia.com": "India",
+  "thehansindia.com": "India",
+  "siasat.com": "India",
+  "telanganatoday.com": "India",
+  "scroll.in": "India",
+  "theprint.in": "India",
+  "thequint.com": "India",
+  "factcheck.thequint.com": "India",
+  "thewire.in": "India",
+  "thenewsminute.com": "India",
+  "altnews.in": "India",
+  "boomlive.in": "India",
+  "factly.in": "India",
+  "newschecker.in": "India",
+  "vishvasnews.com": "India",
+  "digiteye.in": "India",
+  "rbi.org.in": "India",
+  "npr.org": "United States"
+ },
+ "places": {
+  "hyderabad": {
+   "name": "Hyderabad",
+   "lat": 17.385,
+   "lng": 78.487,
+   "country": "India"
+  },
+  "secunderabad": {
+   "name": "Secunderabad",
+   "lat": 17.44,
+   "lng": 78.5,
+   "country": "India"
+  },
+  "delhi": {
+   "name": "Delhi",
+   "lat": 28.614,
+   "lng": 77.209,
+   "country": "India"
+  },
+  "new delhi": {
+   "name": "New Delhi",
+   "lat": 28.614,
+   "lng": 77.209,
+   "country": "India"
+  },
+  "mumbai": {
+   "name": "Mumbai",
+   "lat": 19.076,
+   "lng": 72.878,
+   "country": "India"
+  },
+  "bengaluru": {
+   "name": "Bengaluru",
+   "lat": 12.972,
+   "lng": 77.595,
+   "country": "India"
+  },
+  "bangalore": {
+   "name": "Bangalore",
+   "lat": 12.972,
+   "lng": 77.595,
+   "country": "India"
+  },
+  "chennai": {
+   "name": "Chennai",
+   "lat": 13.083,
+   "lng": 80.271,
+   "country": "India"
+  },
+  "kolkata": {
+   "name": "Kolkata",
+   "lat": 22.573,
+   "lng": 88.364,
+   "country": "India"
+  },
+  "pune": {
+   "name": "Pune",
+   "lat": 18.52,
+   "lng": 73.857,
+   "country": "India"
+  },
+  "ahmedabad": {
+   "name": "Ahmedabad",
+   "lat": 23.023,
+   "lng": 72.572,
+   "country": "India"
+  },
+  "jaipur": {
+   "name": "Jaipur",
+   "lat": 26.912,
+   "lng": 75.787,
+   "country": "India"
+  },
+  "lucknow": {
+   "name": "Lucknow",
+   "lat": 26.847,
+   "lng": 80.947,
+   "country": "India"
+  },
+  "visakhapatnam": {
+   "name": "Visakhapatnam",
+   "lat": 17.687,
+   "lng": 83.219,
+   "country": "India"
+  },
+  "vijayawada": {
+   "name": "Vijayawada",
+   "lat": 16.506,
+   "lng": 80.648,
+   "country": "India"
+  },
+  "warangal": {
+   "name": "Warangal",
+   "lat": 17.969,
+   "lng": 79.594,
+   "country": "India"
+  },
+  "amaravati": {
+   "name": "Amaravati",
+   "lat": 16.515,
+   "lng": 80.516,
+   "country": "India"
+  },
+  "thiruvananthapuram": {
+   "name": "Thiruvananthapuram",
+   "lat": 8.524,
+   "lng": 76.937,
+   "country": "India"
+  },
+  "kochi": {
+   "name": "Kochi",
+   "lat": 9.931,
+   "lng": 76.267,
+   "country": "India"
+  },
+  "bhopal": {
+   "name": "Bhopal",
+   "lat": 23.26,
+   "lng": 77.413,
+   "country": "India"
+  },
+  "chandigarh": {
+   "name": "Chandigarh",
+   "lat": 30.733,
+   "lng": 76.779,
+   "country": "India"
+  },
+  "patna": {
+   "name": "Patna",
+   "lat": 25.594,
+   "lng": 85.138,
+   "country": "India"
+  },
+  "srinagar": {
+   "name": "Srinagar",
+   "lat": 34.084,
+   "lng": 74.797,
+   "country": "India"
+  },
+  "guwahati": {
+   "name": "Guwahati",
+   "lat": 26.144,
+   "lng": 91.736,
+   "country": "India"
+  },
+  "bhubaneswar": {
+   "name": "Bhubaneswar",
+   "lat": 20.296,
+   "lng": 85.825,
+   "country": "India"
+  },
+  "nagpur": {
+   "name": "Nagpur",
+   "lat": 21.146,
+   "lng": 79.088,
+   "country": "India"
+  },
+  "surat": {
+   "name": "Surat",
+   "lat": 21.17,
+   "lng": 72.831,
+   "country": "India"
+  },
+  "coimbatore": {
+   "name": "Coimbatore",
+   "lat": 11.017,
+   "lng": 76.956,
+   "country": "India"
+  },
+  "madurai": {
+   "name": "Madurai",
+   "lat": 9.925,
+   "lng": 78.12,
+   "country": "India"
+  },
+  "mysuru": {
+   "name": "Mysuru",
+   "lat": 12.296,
+   "lng": 76.639,
+   "country": "India"
+  },
+  "kanpur": {
+   "name": "Kanpur",
+   "lat": 26.449,
+   "lng": 80.332,
+   "country": "India"
+  },
+  "sriharikota": {
+   "name": "Sriharikota",
+   "lat": 13.72,
+   "lng": 80.23,
+   "country": "India"
+  },
+  "telangana": {
+   "name": "Telangana",
+   "lat": 17.9,
+   "lng": 79.6,
+   "country": "India"
+  },
+  "andhra pradesh": {
+   "name": "Andhra Pradesh",
+   "lat": 15.9,
+   "lng": 79.7,
+   "country": "India"
+  },
+  "karnataka": {
+   "name": "Karnataka",
+   "lat": 15.3,
+   "lng": 75.7,
+   "country": "India"
+  },
+  "maharashtra": {
+   "name": "Maharashtra",
+   "lat": 19.7,
+   "lng": 75.7,
+   "country": "India"
+  },
+  "tamil nadu": {
+   "name": "Tamil Nadu",
+   "lat": 11.1,
+   "lng": 78.7,
+   "country": "India"
+  },
+  "kerala": {
+   "name": "Kerala",
+   "lat": 10.85,
+   "lng": 76.3,
+   "country": "India"
+  },
+  "gujarat": {
+   "name": "Gujarat",
+   "lat": 22.3,
+   "lng": 71.2,
+   "country": "India"
+  },
+  "west bengal": {
+   "name": "West Bengal",
+   "lat": 22.99,
+   "lng": 87.85,
+   "country": "India"
+  },
+  "uttar pradesh": {
+   "name": "Uttar Pradesh",
+   "lat": 26.8,
+   "lng": 80.9,
+   "country": "India"
+  },
+  "rajasthan": {
+   "name": "Rajasthan",
+   "lat": 27.0,
+   "lng": 74.2,
+   "country": "India"
+  },
+  "london": {
+   "name": "London",
+   "lat": 51.507,
+   "lng": -0.128,
+   "country": "United Kingdom"
+  },
+  "paris": {
+   "name": "Paris",
+   "lat": 48.857,
+   "lng": 2.352,
+   "country": "France"
+  },
+  "berlin": {
+   "name": "Berlin",
+   "lat": 52.52,
+   "lng": 13.405,
+   "country": "Germany"
+  },
+  "munich": {
+   "name": "Munich",
+   "lat": 48.14,
+   "lng": 11.582,
+   "country": "Germany"
+  },
+  "frankfurt": {
+   "name": "Frankfurt",
+   "lat": 50.11,
+   "lng": 8.682,
+   "country": "Germany"
+  },
+  "madrid": {
+   "name": "Madrid",
+   "lat": 40.417,
+   "lng": -3.704,
+   "country": "Spain"
+  },
+  "barcelona": {
+   "name": "Barcelona",
+   "lat": 41.385,
+   "lng": 2.173,
+   "country": "Spain"
+  },
+  "rome": {
+   "name": "Rome",
+   "lat": 41.903,
+   "lng": 12.496,
+   "country": "Italy"
+  },
+  "milan": {
+   "name": "Milan",
+   "lat": 45.464,
+   "lng": 9.19,
+   "country": "Italy"
+  },
+  "vienna": {
+   "name": "Vienna",
+   "lat": 48.208,
+   "lng": 16.373,
+   "country": "Austria"
+  },
+  "brussels": {
+   "name": "Brussels",
+   "lat": 50.85,
+   "lng": 4.352,
+   "country": "Belgium"
+  },
+  "amsterdam": {
+   "name": "Amsterdam",
+   "lat": 52.368,
+   "lng": 4.904,
+   "country": "Netherlands"
+  },
+  "geneva": {
+   "name": "Geneva",
+   "lat": 46.204,
+   "lng": 6.143,
+   "country": "Switzerland"
+  },
+  "zurich": {
+   "name": "Zurich",
+   "lat": 47.377,
+   "lng": 8.541,
+   "country": "Switzerland"
+  },
+  "lisbon": {
+   "name": "Lisbon",
+   "lat": 38.722,
+   "lng": -9.139,
+   "country": "Portugal"
+  },
+  "dublin": {
+   "name": "Dublin",
+   "lat": 53.35,
+   "lng": -6.26,
+   "country": "Ireland"
+  },
+  "oslo": {
+   "name": "Oslo",
+   "lat": 59.914,
+   "lng": 10.752,
+   "country": "Norway"
+  },
+  "stockholm": {
+   "name": "Stockholm",
+   "lat": 59.329,
+   "lng": 18.069,
+   "country": "Sweden"
+  },
+  "copenhagen": {
+   "name": "Copenhagen",
+   "lat": 55.676,
+   "lng": 12.568,
+   "country": "Denmark"
+  },
+  "helsinki": {
+   "name": "Helsinki",
+   "lat": 60.17,
+   "lng": 24.938,
+   "country": "Finland"
+  },
+  "warsaw": {
+   "name": "Warsaw",
+   "lat": 52.23,
+   "lng": 21.012,
+   "country": "Poland"
+  },
+  "prague": {
+   "name": "Prague",
+   "lat": 50.075,
+   "lng": 14.438,
+   "country": "Czechia"
+  },
+  "budapest": {
+   "name": "Budapest",
+   "lat": 47.498,
+   "lng": 19.04,
+   "country": "Hungary"
+  },
+  "athens": {
+   "name": "Athens",
+   "lat": 37.984,
+   "lng": 23.728,
+   "country": "Greece"
+  },
+  "kyiv": {
+   "name": "Kyiv",
+   "lat": 50.45,
+   "lng": 30.523,
+   "country": "Ukraine"
+  },
+  "moscow": {
+   "name": "Moscow",
+   "lat": 55.756,
+   "lng": 37.617,
+   "country": "Russia"
+  },
+  "st petersburg": {
+   "name": "St Petersburg",
+   "lat": 59.934,
+   "lng": 30.336,
+   "country": "Russia"
+  },
+  "minsk": {
+   "name": "Minsk",
+   "lat": 53.9,
+   "lng": 27.567,
+   "country": "Belarus"
+  },
+  "istanbul": {
+   "name": "Istanbul",
+   "lat": 41.008,
+   "lng": 28.978,
+   "country": "Turkey"
+  },
+  "ankara": {
+   "name": "Ankara",
+   "lat": 39.933,
+   "lng": 32.86,
+   "country": "Turkey"
+  },
+  "crimea": {
+   "name": "Crimea",
+   "lat": 45.3,
+   "lng": 34.4,
+   "country": "Ukraine"
+  },
+  "washington": {
+   "name": "Washington",
+   "lat": 38.907,
+   "lng": -77.037,
+   "country": "United States"
+  },
+  "new york": {
+   "name": "New York",
+   "lat": 40.713,
+   "lng": -74.006,
+   "country": "United States"
+  },
+  "los angeles": {
+   "name": "Los Angeles",
+   "lat": 34.052,
+   "lng": -118.244,
+   "country": "United States"
+  },
+  "san francisco": {
+   "name": "San Francisco",
+   "lat": 37.775,
+   "lng": -122.419,
+   "country": "United States"
+  },
+  "silicon valley": {
+   "name": "Silicon Valley",
+   "lat": 37.39,
+   "lng": -122.08,
+   "country": "United States"
+  },
+  "chicago": {
+   "name": "Chicago",
+   "lat": 41.878,
+   "lng": -87.63,
+   "country": "United States"
+  },
+  "houston": {
+   "name": "Houston",
+   "lat": 29.76,
+   "lng": -95.37,
+   "country": "United States"
+  },
+  "seattle": {
+   "name": "Seattle",
+   "lat": 47.606,
+   "lng": -122.332,
+   "country": "United States"
+  },
+  "boston": {
+   "name": "Boston",
+   "lat": 42.36,
+   "lng": -71.059,
+   "country": "United States"
+  },
+  "miami": {
+   "name": "Miami",
+   "lat": 25.762,
+   "lng": -80.192,
+   "country": "United States"
+  },
+  "atlanta": {
+   "name": "Atlanta",
+   "lat": 33.749,
+   "lng": -84.388,
+   "country": "United States"
+  },
+  "florida": {
+   "name": "Florida",
+   "lat": 27.8,
+   "lng": -81.7,
+   "country": "United States"
+  },
+  "california": {
+   "name": "California",
+   "lat": 36.8,
+   "lng": -119.4,
+   "country": "United States"
+  },
+  "texas": {
+   "name": "Texas",
+   "lat": 31.0,
+   "lng": -100.0,
+   "country": "United States"
+  },
+  "cape canaveral": {
+   "name": "Cape Canaveral",
+   "lat": 28.392,
+   "lng": -80.605,
+   "country": "United States"
+  },
+  "kennedy space center": {
+   "name": "Kennedy Space Center",
+   "lat": 28.573,
+   "lng": -80.649,
+   "country": "United States"
+  },
+  "toronto": {
+   "name": "Toronto",
+   "lat": 43.653,
+   "lng": -79.383,
+   "country": "Canada"
+  },
+  "ottawa": {
+   "name": "Ottawa",
+   "lat": 45.422,
+   "lng": -75.697,
+   "country": "Canada"
+  },
+  "vancouver": {
+   "name": "Vancouver",
+   "lat": 49.283,
+   "lng": -123.121,
+   "country": "Canada"
+  },
+  "mexico city": {
+   "name": "Mexico City",
+   "lat": 19.433,
+   "lng": -99.133,
+   "country": "Mexico"
+  },
+  "havana": {
+   "name": "Havana",
+   "lat": 23.114,
+   "lng": -82.366,
+   "country": "Cuba"
+  },
+  "bogota": {
+   "name": "Bogota",
+   "lat": 4.711,
+   "lng": -74.072,
+   "country": "Colombia"
+  },
+  "lima": {
+   "name": "Lima",
+   "lat": -12.046,
+   "lng": -77.043,
+   "country": "Peru"
+  },
+  "santiago": {
+   "name": "Santiago",
+   "lat": -33.449,
+   "lng": -70.669,
+   "country": "Chile"
+  },
+  "buenos aires": {
+   "name": "Buenos Aires",
+   "lat": -34.604,
+   "lng": -58.382,
+   "country": "Argentina"
+  },
+  "sao paulo": {
+   "name": "Sao Paulo",
+   "lat": -23.55,
+   "lng": -46.633,
+   "country": "Brazil"
+  },
+  "rio de janeiro": {
+   "name": "Rio de Janeiro",
+   "lat": -22.907,
+   "lng": -43.173,
+   "country": "Brazil"
+  },
+  "brasilia": {
+   "name": "Brasilia",
+   "lat": -15.794,
+   "lng": -47.882,
+   "country": "Brazil"
+  },
+  "beijing": {
+   "name": "Beijing",
+   "lat": 39.904,
+   "lng": 116.407,
+   "country": "China"
+  },
+  "shanghai": {
+   "name": "Shanghai",
+   "lat": 31.23,
+   "lng": 121.474,
+   "country": "China"
+  },
+  "shenzhen": {
+   "name": "Shenzhen",
+   "lat": 22.543,
+   "lng": 114.058,
+   "country": "China"
+  },
+  "tokyo": {
+   "name": "Tokyo",
+   "lat": 35.676,
+   "lng": 139.65,
+   "country": "Japan"
+  },
+  "seoul": {
+   "name": "Seoul",
+   "lat": 37.567,
+   "lng": 126.978,
+   "country": "South Korea"
+  },
+  "taipei": {
+   "name": "Taipei",
+   "lat": 25.033,
+   "lng": 121.565,
+   "country": "Taiwan"
+  },
+  "singapore city": {
+   "name": "Singapore City",
+   "lat": 1.352,
+   "lng": 103.82,
+   "country": "Singapore"
+  },
+  "bangkok": {
+   "name": "Bangkok",
+   "lat": 13.756,
+   "lng": 100.502,
+   "country": "Thailand"
+  },
+  "hanoi": {
+   "name": "Hanoi",
+   "lat": 21.028,
+   "lng": 105.854,
+   "country": "Vietnam"
+  },
+  "manila": {
+   "name": "Manila",
+   "lat": 14.6,
+   "lng": 120.984,
+   "country": "Philippines"
+  },
+  "jakarta": {
+   "name": "Jakarta",
+   "lat": -6.209,
+   "lng": 106.846,
+   "country": "Indonesia"
+  },
+  "kuala lumpur": {
+   "name": "Kuala Lumpur",
+   "lat": 3.139,
+   "lng": 101.687,
+   "country": "Malaysia"
+  },
+  "sydney": {
+   "name": "Sydney",
+   "lat": -33.869,
+   "lng": 151.209,
+   "country": "Australia"
+  },
+  "melbourne": {
+   "name": "Melbourne",
+   "lat": -37.814,
+   "lng": 144.963,
+   "country": "Australia"
+  },
+  "wellington": {
+   "name": "Wellington",
+   "lat": -41.287,
+   "lng": 174.776,
+   "country": "New Zealand"
+  },
+  "auckland": {
+   "name": "Auckland",
+   "lat": -36.849,
+   "lng": 174.763,
+   "country": "New Zealand"
+  },
+  "dubai": {
+   "name": "Dubai",
+   "lat": 25.205,
+   "lng": 55.271,
+   "country": "United Arab Emirates"
+  },
+  "abu dhabi": {
+   "name": "Abu Dhabi",
+   "lat": 24.454,
+   "lng": 54.377,
+   "country": "United Arab Emirates"
+  },
+  "riyadh": {
+   "name": "Riyadh",
+   "lat": 24.714,
+   "lng": 46.675,
+   "country": "Saudi Arabia"
+  },
+  "doha": {
+   "name": "Doha",
+   "lat": 25.285,
+   "lng": 51.531,
+   "country": "Qatar"
+  },
+  "tehran": {
+   "name": "Tehran",
+   "lat": 35.689,
+   "lng": 51.389,
+   "country": "Iran"
+  },
+  "baghdad": {
+   "name": "Baghdad",
+   "lat": 33.315,
+   "lng": 44.366,
+   "country": "Iraq"
+  },
+  "jerusalem": {
+   "name": "Jerusalem",
+   "lat": 31.768,
+   "lng": 35.214,
+   "country": "Israel"
+  },
+  "tel aviv": {
+   "name": "Tel Aviv",
+   "lat": 32.085,
+   "lng": 34.782,
+   "country": "Israel"
+  },
+  "gaza": {
+   "name": "Gaza",
+   "lat": 31.4,
+   "lng": 34.3,
+   "country": "Palestine"
+  },
+  "west bank": {
+   "name": "West Bank",
+   "lat": 31.95,
+   "lng": 35.3,
+   "country": "Palestine"
+  },
+  "beirut": {
+   "name": "Beirut",
+   "lat": 33.894,
+   "lng": 35.502,
+   "country": "Lebanon"
+  },
+  "damascus": {
+   "name": "Damascus",
+   "lat": 33.514,
+   "lng": 36.277,
+   "country": "Syria"
+  },
+  "kabul": {
+   "name": "Kabul",
+   "lat": 34.556,
+   "lng": 69.207,
+   "country": "Afghanistan"
+  },
+  "islamabad": {
+   "name": "Islamabad",
+   "lat": 33.684,
+   "lng": 73.048,
+   "country": "Pakistan"
+  },
+  "karachi": {
+   "name": "Karachi",
+   "lat": 24.861,
+   "lng": 67.001,
+   "country": "Pakistan"
+  },
+  "lahore": {
+   "name": "Lahore",
+   "lat": 31.52,
+   "lng": 74.359,
+   "country": "Pakistan"
+  },
+  "dhaka": {
+   "name": "Dhaka",
+   "lat": 23.811,
+   "lng": 90.413,
+   "country": "Bangladesh"
+  },
+  "kathmandu": {
+   "name": "Kathmandu",
+   "lat": 27.717,
+   "lng": 85.324,
+   "country": "Nepal"
+  },
+  "colombo": {
+   "name": "Colombo",
+   "lat": 6.927,
+   "lng": 79.861,
+   "country": "Sri Lanka"
+  },
+  "baku": {
+   "name": "Baku",
+   "lat": 40.41,
+   "lng": 49.867,
+   "country": "Azerbaijan"
+  },
+  "tashkent": {
+   "name": "Tashkent",
+   "lat": 41.3,
+   "lng": 69.24,
+   "country": "Uzbekistan"
+  },
+  "almaty": {
+   "name": "Almaty",
+   "lat": 43.238,
+   "lng": 76.889,
+   "country": "Kazakhstan"
+  },
+  "cairo": {
+   "name": "Cairo",
+   "lat": 30.044,
+   "lng": 31.236,
+   "country": "Egypt"
+  },
+  "lagos": {
+   "name": "Lagos",
+   "lat": 6.524,
+   "lng": 3.379,
+   "country": "Nigeria"
+  },
+  "abuja": {
+   "name": "Abuja",
+   "lat": 9.077,
+   "lng": 7.399,
+   "country": "Nigeria"
+  },
+  "nairobi": {
+   "name": "Nairobi",
+   "lat": -1.292,
+   "lng": 36.822,
+   "country": "Kenya"
+  },
+  "addis ababa": {
+   "name": "Addis Ababa",
+   "lat": 9.03,
+   "lng": 38.74,
+   "country": "Ethiopia"
+  },
+  "accra": {
+   "name": "Accra",
+   "lat": 5.604,
+   "lng": -0.187,
+   "country": "Ghana"
+  },
+  "johannesburg": {
+   "name": "Johannesburg",
+   "lat": -26.204,
+   "lng": 28.047,
+   "country": "South Africa"
+  },
+  "cape town": {
+   "name": "Cape Town",
+   "lat": -33.925,
+   "lng": 18.424,
+   "country": "South Africa"
+  },
+  "kinshasa": {
+   "name": "Kinshasa",
+   "lat": -4.442,
+   "lng": 15.266,
+   "country": "DR Congo"
+  }
+ }
+}

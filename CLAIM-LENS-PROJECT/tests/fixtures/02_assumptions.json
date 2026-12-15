@@ -1,0 +1,32 @@
+[
+  {
+    "assumption_id": "c1.a1",
+    "claim_id": "c1",
+    "text": "Company X launched a new AI model.",
+    "entity": "Company X",
+    "action": "launched",
+    "object": "AI model",
+    "date": null,
+    "location": null
+  },
+  {
+    "assumption_id": "c1.a2",
+    "claim_id": "c1",
+    "text": "Company X's AI model launch took place in Hyderabad.",
+    "entity": "Company X",
+    "action": null,
+    "object": null,
+    "date": null,
+    "location": "Hyderabad"
+  },
+  {
+    "assumption_id": "c1.a3",
+    "claim_id": "c1",
+    "text": "Company X's AI model launch took place in March 2026.",
+    "entity": "Company X",
+    "action": null,
+    "object": null,
+    "date": "March 2026",
+    "location": null
+  }
+]

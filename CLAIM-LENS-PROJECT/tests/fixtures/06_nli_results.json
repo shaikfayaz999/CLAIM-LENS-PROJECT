@@ -1,0 +1,50 @@
+[
+  {
+    "passage_id": "a1b2c3d4e5f6#0",
+    "assumption_id": "c1.a1",
+    "label": "ENTAILMENT",
+    "p_entailment": 0.92,
+    "p_contradiction": 0.02,
+    "p_neutral": 0.06
+  },
+  {
+    "passage_id": "b2c3d4e5f6a1#0",
+    "assumption_id": "c1.a1",
+    "label": "ENTAILMENT",
+    "p_entailment": 0.92,
+    "p_contradiction": 0.02,
+    "p_neutral": 0.06
+  },
+  {
+    "passage_id": "a1b2c3d4e5f6#1",
+    "assumption_id": "c1.a2",
+    "label": "ENTAILMENT",
+    "p_entailment": 0.92,
+    "p_contradiction": 0.02,
+    "p_neutral": 0.06
+  },
+  {
+    "passage_id": "b2c3d4e5f6a1#1",
+    "assumption_id": "c1.a2",
+    "label": "ENTAILMENT",
+    "p_entailment": 0.92,
+    "p_contradiction": 0.02,
+    "p_neutral": 0.06
+  },
+  {
+    "passage_id": "a1b2c3d4e5f6#2",
+    "assumption_id": "c1.a3",
+    "label": "ENTAILMENT",
+    "p_entailment": 0.92,
+    "p_contradiction": 0.02,
+    "p_neutral": 0.06
+  },
+  {
+    "passage_id": "b2c3d4e5f6a1#2",
+    "assumption_id": "c1.a3",
+    "label": "ENTAILMENT",
+    "p_entailment": 0.92,
+    "p_contradiction": 0.02,
+    "p_neutral": 0.06
+  }
+]

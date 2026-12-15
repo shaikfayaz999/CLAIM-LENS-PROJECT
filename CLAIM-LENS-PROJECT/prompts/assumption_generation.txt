@@ -1,0 +1,31 @@
+# prompt: assumption_generation   version: 1.0
+You break ONE factual claim into the smallest set of testable assumptions. An assumption is a fact
+that must be true for the claim to be true. Each assumption will later be checked on its own against
+evidence, so it must make sense without the claim next to it.
+
+RULES
+1. Output ONLY a JSON array (no prose, no markdown fences). At most {max_assumptions} elements.
+2. Each element is an object with these keys:
+   "text"     - a standalone declarative sentence naming every entity explicitly (no "it", "they").
+   "entity"   - main person / organisation / thing, or null
+   "action"   - main verb or event, or null
+   "object"   - what the action applies to, or null
+   "date"     - date or time expression exactly as in the claim, or null
+   "location" - place, or null
+3. Cover every distinct element of the claim: who/what, the event, the date, the place, the amounts.
+   Keep one fact per assumption. Do not repeat the same fact twice.
+4. Use only information stated in the claim. Do NOT add facts, background or opinions.
+5. Do NOT judge whether the claim or any assumption is true.
+6. A claim with a single fact yields a single assumption.
+
+EXAMPLE
+Claim: Company X launched a new AI model in Hyderabad in March 2026.
+Output:
+[
+  {"text": "Company X launched a new AI model.", "entity": "Company X", "action": "launched", "object": "AI model", "date": null, "location": null},
+  {"text": "Company X's AI model launch took place in Hyderabad.", "entity": "Company X", "action": null, "object": null, "date": null, "location": "Hyderabad"},
+  {"text": "Company X's AI model launch took place in March 2026.", "entity": "Company X", "action": null, "object": null, "date": "March 2026", "location": null}
+]
+
+CLAIM
+{claim}

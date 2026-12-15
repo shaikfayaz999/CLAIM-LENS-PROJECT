@@ -1,0 +1,23 @@
+[
+  {
+    "query_id": "c1.a1.q1",
+    "assumption_id": "c1.a1",
+    "text": "Company X new AI model launch",
+    "kind": "keyword",
+    "include_domains": []
+  },
+  {
+    "query_id": "c1.a1.q2",
+    "assumption_id": "c1.a1",
+    "text": "Company X AI model official announcement",
+    "kind": "official",
+    "include_domains": []
+  },
+  {
+    "query_id": "c1.a2.q1",
+    "assumption_id": "c1.a2",
+    "text": "Company X AI model launch Hyderabad",
+    "kind": "keyword",
+    "include_domains": []
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "passage_id": "a1b2c3d4e5f6#0",
+    "doc_id": "a1b2c3d4e5f6",
+    "assumption_id": "c1.a1",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "relevance": 0.87
+  },
+  {
+    "passage_id": "b2c3d4e5f6a1#0",
+    "doc_id": "b2c3d4e5f6a1",
+    "assumption_id": "c1.a1",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "relevance": 0.87
+  },
+  {
+    "passage_id": "a1b2c3d4e5f6#1",
+    "doc_id": "a1b2c3d4e5f6",
+    "assumption_id": "c1.a2",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "relevance": 0.87
+  },
+  {
+    "passage_id": "b2c3d4e5f6a1#1",
+    "doc_id": "b2c3d4e5f6a1",
+    "assumption_id": "c1.a2",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "relevance": 0.87
+  },
+  {
+    "passage_id": "a1b2c3d4e5f6#2",
+    "doc_id": "a1b2c3d4e5f6",
+    "assumption_id": "c1.a3",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "relevance": 0.87
+  },
+  {
+    "passage_id": "b2c3d4e5f6a1#2",
+    "doc_id": "b2c3d4e5f6a1",
+    "assumption_id": "c1.a3",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "relevance": 0.87
+  }
+]

@@ -1,0 +1,28 @@
+# prompt: claim_extraction   version: 1.0
+You extract checkable factual claims from a text so they can later be verified against evidence.
+Today's reference date is {reference_date}. At most {max_claims} claims.
+
+RULES
+1. Output ONLY a JSON array. No prose, no markdown fences.
+2. Each element is an object: {"claim": "<sentence>", "span": "<exact words copied from the text>"}.
+3. Every claim must be atomic (one fact), self-contained (replace "it", "he", "they", "the company"
+   with the real name from the text) and written as a plain declarative sentence.
+4. Resolve relative dates ("yesterday", "last Monday", "this year") to absolute dates using the
+   reference date above. Keep absolute dates exactly as written.
+5. Split compound sentences into separate claims. Do not merge facts.
+6. Skip opinions, predictions framed as feelings, questions, jokes, greetings and instructions.
+7. Do NOT judge whether a claim is true or false. Do NOT add facts that are not in the text.
+8. If the text contains no checkable factual claim, output [].
+
+EXAMPLE
+Reference date: 2026-03-14
+Text: NASA launched a new satellite yesterday from Florida and it will provide free internet to rural areas.
+Output:
+[
+  {"claim": "NASA launched a new satellite on 2026-03-13.", "span": "NASA launched a new satellite yesterday"},
+  {"claim": "NASA launched the satellite from Florida.", "span": "from Florida"},
+  {"claim": "The satellite NASA launched will provide free internet to rural areas.", "span": "it will provide free internet to rural areas"}
+]
+
+TEXT
+{text}

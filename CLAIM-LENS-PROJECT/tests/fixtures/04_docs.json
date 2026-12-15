@@ -1,0 +1,44 @@
+[
+  {
+    "doc_id": "a1b2c3d4e5f6",
+    "url": "https://company-x.example/news/model-y",
+    "title": "Company X announces Model Y",
+    "domain": "company-x.example",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026.",
+    "source_kind": "web",
+    "retrieved_by": [
+      "c1.a1.q1",
+      "c1.a1.q2",
+      "c1.a2.q1"
+    ],
+    "assumption_ids": [
+      "c1.a1",
+      "c1.a2",
+      "c1.a3"
+    ],
+    "published_date": "2026-03-12",
+    "fact_check_rating": null,
+    "metadata": {}
+  },
+  {
+    "doc_id": "b2c3d4e5f6a1",
+    "url": "https://news-one.example/tech/model-y",
+    "title": "News One: Model Y launched",
+    "domain": "news-one.example",
+    "text": "Company X announced Model Y at an event in Hyderabad on 12 March 2026. (News One)",
+    "source_kind": "web",
+    "retrieved_by": [
+      "c1.a1.q1",
+      "c1.a1.q2",
+      "c1.a2.q1"
+    ],
+    "assumption_ids": [
+      "c1.a1",
+      "c1.a2",
+      "c1.a3"
+    ],
+    "published_date": "2026-03-13",
+    "fact_check_rating": null,
+    "metadata": {}
+  }
+]

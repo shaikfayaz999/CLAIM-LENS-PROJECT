@@ -1,0 +1,33 @@
+{
+  "_note": "Curated free RSS/Atom feeds read by modules/news_sources.py. These URLs could NOT be tested from the build sandbox (no outbound access), so each one is UNVERIFIED: a feed that fails is skipped and logged, never fatal. Add, remove or fix entries freely. The reliability tier of each item comes from data/source_tiers.json by domain, not from this file.",
+  "feeds": [
+    {"name": "BBC News - World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "kind": "news"},
+    {"name": "BBC News - Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml", "kind": "news"},
+    {"name": "BBC News - Science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", "kind": "news"},
+    {"name": "The Guardian - World", "url": "https://www.theguardian.com/world/rss", "kind": "news"},
+    {"name": "The Guardian - Technology", "url": "https://www.theguardian.com/technology/rss", "kind": "news"},
+    {"name": "Al Jazeera - All", "url": "https://www.aljazeera.com/xml/rss/all.xml", "kind": "news"},
+    {"name": "NPR - News", "url": "https://feeds.npr.org/1001/rss.xml", "kind": "news"},
+    {"name": "DW - All", "url": "https://rss.dw.com/rdf/rss-en-all", "kind": "news"},
+    {"name": "France 24 - English", "url": "https://www.france24.com/en/rss", "kind": "news"},
+    {"name": "ABC Australia - Top stories", "url": "https://www.abc.net.au/news/feed/51120/rss.xml", "kind": "news"},
+    {"name": "The Hindu - National", "url": "https://www.thehindu.com/news/national/feeder/default.rss", "kind": "news"},
+    {"name": "The Hindu - International", "url": "https://www.thehindu.com/news/international/feeder/default.rss", "kind": "news"},
+    {"name": "The Hindu - Telangana", "url": "https://www.thehindu.com/news/national/telangana/feeder/default.rss", "kind": "news"},
+    {"name": "Indian Express - India", "url": "https://indianexpress.com/section/india/feed/", "kind": "news"},
+    {"name": "Hindustan Times - India", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml", "kind": "news"},
+    {"name": "Times of India - Top stories", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms", "kind": "news"},
+    {"name": "NDTV - Top stories", "url": "https://feeds.feedburner.com/ndtvnews-top-stories", "kind": "news"},
+    {"name": "Deccan Herald - National", "url": "https://www.deccanherald.com/national/rss", "kind": "news"},
+    {"name": "Scroll.in", "url": "https://feeds.feedburner.com/ScrollinArticles.rss", "kind": "news"},
+    {"name": "PIB - Press releases", "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "kind": "official"},
+    {"name": "NASA - Breaking news", "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss", "kind": "official"},
+    {"name": "WHO - News", "url": "https://www.who.int/rss-feeds/news-english.xml", "kind": "official"},
+    {"name": "Alt News", "url": "https://www.altnews.in/feed/", "kind": "fact_check"},
+    {"name": "BOOM", "url": "https://www.boomlive.in/feed", "kind": "fact_check"},
+    {"name": "Snopes", "url": "https://www.snopes.com/feed/", "kind": "fact_check"},
+    {"name": "PolitiFact", "url": "https://www.politifact.com/rss/all/", "kind": "fact_check"},
+    {"name": "FactCheck.org", "url": "https://www.factcheck.org/feed/", "kind": "fact_check"},
+    {"name": "Full Fact", "url": "https://fullfact.org/feed/all/", "kind": "fact_check"}
+  ]
+}

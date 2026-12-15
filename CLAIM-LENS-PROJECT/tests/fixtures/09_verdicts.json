@@ -1,0 +1,70 @@
+{
+  "assumption_verdicts": [
+    {
+      "assumption_id": "c1.a1",
+      "verdict": "SUPPORTED",
+      "support_score": 0.783,
+      "refute_score": 0.0,
+      "evidence_strength": 1.0,
+      "used_evidence": [
+        {
+          "passage_id": "a1b2c3d4e5f6#0",
+          "doc_id": "a1b2c3d4e5f6",
+          "label": "ENTAILMENT",
+          "contribution": 0.783,
+          "cluster_id": "k1"
+        }
+      ],
+      "reason_code": "SUPPORTED_STRONG",
+      "explanation": "2 documents, 1 independent origin"
+    },
+    {
+      "assumption_id": "c1.a2",
+      "verdict": "SUPPORTED",
+      "support_score": 0.783,
+      "refute_score": 0.0,
+      "evidence_strength": 1.0,
+      "used_evidence": [
+        {
+          "passage_id": "a1b2c3d4e5f6#1",
+          "doc_id": "a1b2c3d4e5f6",
+          "label": "ENTAILMENT",
+          "contribution": 0.783,
+          "cluster_id": "k1"
+        }
+      ],
+      "reason_code": "SUPPORTED_STRONG",
+      "explanation": "2 documents, 1 independent origin"
+    },
+    {
+      "assumption_id": "c1.a3",
+      "verdict": "SUPPORTED",
+      "support_score": 0.783,
+      "refute_score": 0.0,
+      "evidence_strength": 1.0,
+      "used_evidence": [
+        {
+          "passage_id": "a1b2c3d4e5f6#2",
+          "doc_id": "a1b2c3d4e5f6",
+          "label": "ENTAILMENT",
+          "contribution": 0.783,
+          "cluster_id": "k1"
+        }
+      ],
+      "reason_code": "SUPPORTED_STRONG",
+      "explanation": "2 documents, 1 independent origin"
+    }
+  ],
+  "claim_verdicts": [
+    {
+      "claim_id": "c1",
+      "verdict": "SUPPORTED",
+      "assumption_ids": [
+        "c1.a1",
+        "c1.a2",
+        "c1.a3"
+      ]
+    }
+  ],
+  "final_verdict": "SUPPORTED"
+}

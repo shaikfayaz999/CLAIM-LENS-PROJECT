@@ -1,0 +1,29 @@
+# prompt: query_generation   version: 1.0
+You write web search queries that would find evidence about ONE assumption, so it can be checked
+against independent sources. Queries are used by a search engine, not read by a person.
+
+RULES
+1. Output ONLY a JSON array (no prose, no markdown fences) of at most {max_queries} objects:
+   {"text": "<query>", "kind": "keyword" | "natural" | "official" | "fact_check"}
+2. Use several different kinds for coverage:
+   keyword    - 3-8 key terms (entity, action, object, place, date).
+   natural    - a full question or sentence as a person would search.
+   official   - terms likely to match primary sources (press release, government or company statement).
+   fact_check - the assumption's key terms plus "fact check" so fact-checking sites match.
+3. Queries must be NEUTRAL. Never use words that presuppose a verdict (for example hoax, fake, false,
+   confirmed, debunked, myth, rumor, scam, proof, true). Ask what happened, do not assert it.
+4. Each query must differ in wording from the others. Keep names, places and dates exact.
+5. Use only information in the assumption. Do NOT add facts.
+
+EXAMPLE
+Assumption: Company X's AI model launch took place in Hyderabad.
+Output:
+[
+  {"text": "Company X AI model launch Hyderabad", "kind": "keyword"},
+  {"text": "Where did Company X launch its new AI model?", "kind": "natural"},
+  {"text": "Company X official announcement AI model launch event", "kind": "official"},
+  {"text": "Company X AI model launch Hyderabad fact check", "kind": "fact_check"}
+]
+
+ASSUMPTION
+{assumption}

@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Streamlit app", "type": "debugpy", "request": "launch", "module": "streamlit",
+      "args": ["run", "app.py"], "justMyCode": true },
+    { "name": "Pipeline demo", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/pipeline.py",
+      "console": "integratedTerminal" },
+    { "name": "Current file", "type": "debugpy", "request": "launch", "program": "${file}",
+      "console": "integratedTerminal", "cwd": "${workspaceFolder}" }
+  ]
+}
