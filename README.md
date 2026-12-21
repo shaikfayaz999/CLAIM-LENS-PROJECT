@@ -8,6 +8,10 @@ Instead of simply predicting whether a statement is fake or real, ClaimLens brea
 
 ---
 
+## Quick Start
+
+From the cloned repository, open the nested `CLAIM-LENS-PROJECT` application directory. With Python 3.11 and a virtual environment active, run `pip install -r requirements.txt`, then `streamlit run app.py`. Open `http://localhost:8501`. For live verification, follow the [API configuration](#-api-configuration) below; keep API keys out of version control.
+
 ## 📌 Table of Contents
 
 1. [Project Overview](#-project-overview)
